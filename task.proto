@@ -1,7 +1,7 @@
 syntax = "proto3";
 
 package task.v1;
-option go_package = "https://example.com";
+option go_package = "github.com/lvajxi03/protosample";
 
 service TaskService {
   rpc CreateTask (CreateTaskRequest) returns (CreateTaskResponse);

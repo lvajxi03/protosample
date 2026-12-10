@@ -1,4 +1,4 @@
-module github.com/lvajxi03/proto-sample
+module github.com/lvajxi03/protosample
 
 go 1.27.4
 

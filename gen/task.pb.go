@@ -4,7 +4,7 @@
 // 	protoc        v6.33.5
 // source: task.proto
 
-package example_com
+package protosample
 
 import (
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
@@ -139,7 +139,7 @@ const file_task_proto_rawDesc = "" +
 	"\x04done\x18\x03 \x01(\bR\x04done2T\n" +
 	"\vTaskService\x12E\n" +
 	"\n" +
-	"CreateTask\x12\x1a.task.v1.CreateTaskRequest\x1a\x1b.task.v1.CreateTaskResponseB\x15Z\x13https://example.comb\x06proto3"
+	"CreateTask\x12\x1a.task.v1.CreateTaskRequest\x1a\x1b.task.v1.CreateTaskResponseB!Z\x1fgithub.com/lvajxi03/protosampleb\x06proto3"
 
 var (
 	file_task_proto_rawDescOnce sync.Once

@@ -4,7 +4,7 @@
 // - protoc             v6.33.5
 // source: task.proto
 
-package example_com
+package protosample
 
 import (
 	context "context"
